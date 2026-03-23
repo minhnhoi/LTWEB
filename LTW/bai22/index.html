@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Xử lý sự kiện chuột</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="statusBar">
+Di chuyển chuột vào các phần tử để xem thông báo
+</div>
+
+<div class="container">
+<h2>Di chuyển chuột vào các phần tử</h2>
+
+<div class="form-group">
+<input type="text" name="HoTen" placeholder="Nhập họ tên"
+onmousemove="hienThongBao('Bạn đang di chuyển chuột vào textbox Họ Tên')"
+onmouseout="hienThongBao('Di chuyển chuột vào các phần tử để xem thông báo')">
+</div>
+
+<div class="radio-group">
+<input type="radio" name="GioiTinh" value="Nam"
+onmousemove="hienThongBao('Bạn đang di chuyển chuột vào Nam')"
+onmouseout="hienThongBao('Di chuyển chuột vào các phần tử để xem thông báo')"> <label>Nam</label>
+
+<input type="radio" name="GioiTinh" value="Nu"
+onmousemove="hienThongBao('Bạn đang di chuyển chuột vào Nữ')"
+onmouseout="hienThongBao('Di chuyển chuột vào các phần tử để xem thông báo')"> <label>Nữ</label>
+</div>
+
+<input type="button" value="Gửi"
+onmousemove="hienThongBao('Bạn đang di chuyển chuột vào nút Gửi')"
+onmouseout="hienThongBao('Di chuyển chuột vào các phần tử để xem thông báo')">
+
+</div>
+
+<script src="bai22.js"></script>
+
+</body>
+</html>

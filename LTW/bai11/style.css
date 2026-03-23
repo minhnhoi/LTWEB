@@ -1,0 +1,23 @@
+body {
+    background-image: url('https://tintuc.dienthoaigiakho.vn/wp-content/uploads/2025/02/nhung-hinh-nen-may-tinh-4k-dep-nhat-3.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+#content {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #FFD700;
+    font-size: 2em;
+}

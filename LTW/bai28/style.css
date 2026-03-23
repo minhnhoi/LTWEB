@@ -1,0 +1,29 @@
+body{
+    font-family: Arial;
+    padding: 20px;
+
+    /* ảnh nền cho trang */
+    background-image: url('anh1.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* textbox */
+
+input{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+
+    background-image: url('anh2.jpg');
+    background-repeat: repeat-x;
+}
+
+/* textarea */
+
+textarea{
+    padding: 10px;
+
+    background-image: url('anh3.jpg');
+    background-repeat: repeat-y;
+}

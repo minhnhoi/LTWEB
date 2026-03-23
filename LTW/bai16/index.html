@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Thay đổi thuộc tính của trang Web</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="bai16.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h2>Nhập vào các giá trị và nhấn nút Thay đổi</h2>
+        <form name="myForm">
+            <div class="input-group">
+                <label for="MauNen">Màu nền:</label>
+                <input type="text" id="MauNen" name="MauNen" value="Nhập màu vào đây (ví dụ blue)" class="input-field">
+            </div>
+            <div class="input-group">
+                <label for="MauChu">Màu chữ:</label>
+                <input type="text" id="MauChu" name="MauChu" value="Nhập màu chữ vào đây (ví dụ white)" class="input-field">
+            </div>
+            <div class="input-group">
+                <label for="TieuDe">Tiêu đề:</label>
+                <input type="text" id="TieuDe" name="TieuDe" value="Tiêu đề mới" class="input-field">
+            </div>
+            <div class="input-group">
+                <label for="TrangThai">Trạng thái:</label>
+                <input type="text" id="TrangThai" name="TrangThai" value="Nhập dòng trạng thái vào đây" class="input-field">
+            </div>
+            <button type="button" name="ThayDoi" class="button" onClick="CapNhat();">Thay đổi</button>
+        </form>
+    </div>
+</body>
+</html>
